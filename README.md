@@ -70,5 +70,5 @@ A person driven by curiosity to understand, explore, and challenge computer syst
 
 ---
 <p align="center">
-  <em>Deep Dive Into Uncertainty</em>
+  <em>Into the unknown</em>
 </p>
